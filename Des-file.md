@@ -1,3 +1,5 @@
+Stored in nobj array
+
 non: number of neurons (rows after header)  
 np: number of parameters (columns in rows)  
 minimum of 4 params for 4 behav functions.  
