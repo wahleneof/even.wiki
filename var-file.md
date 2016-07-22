@@ -6,8 +6,8 @@ minimum 6 cols:
 col0: stim  
 col1: thresh  
 col2: fire strength  
-col3: neur type
-col4: input index
-col5: output index
+col3: neur type  
+col4: input index  
+col5: output index  
 
 
