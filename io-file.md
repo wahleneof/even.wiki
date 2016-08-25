@@ -1,6 +1,6 @@
 nio:<#> number of io lines  
-noi:<#> number of inputs  
-noo:<#> number of outputs  
+nis:<#> number of input streams 
+nos:<#> number of output streams
 //pick i or o depending on whethers its input or output  
 //neur_id is affected neur  
 //stream_id is the corresponding stream id  
