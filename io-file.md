@@ -1,3 +1,5 @@
+Each obj has an io file for each env that it is a part of.  
+title obj_0_env1.io  
 nio:<#> number of io lines  
 nis:<#> number of input streams 
 nos:<#> number of output streams
