@@ -2,7 +2,7 @@ stored in nvar array
 
 non: number of neurs (rows)  
 nv: number of vars (cols)  
-minimum 7 cols:  
+minimum 8 cols:  
 col0: stim  
 col1: thresh  : when negative neur must be inhibed a certian amount  
 col2: fire strength : any value - negative is inhib neur, positive is stim neur  
