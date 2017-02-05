@@ -19,3 +19,6 @@ any other details should be abstracted
   * Create the main while loop, make it continue when state == 0:   
     `int *main_state = (int *)state;`  
     `while((*maint_sate)==0) {`
+  * In each loop grab the next job to be completed (output set by backend):  
+    `work=get_next_output(env_id,env_api_control);//get next work`  
+    get_next_output returns null if no work is in the queue or will return a pointer of type struct job
