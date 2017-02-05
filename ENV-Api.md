@@ -11,3 +11,8 @@ any other details should be abstracted
   * The environment should keep a pointer to the env_control and env_dat structs as they are used to pass control information and data between the environment and backend engine
   * Create and array of doubles to hold values for istreams, the backend will grab these values. Note that depending on the rate of change of the values, the backend is not guaranteed to grab every value as it changes.   
   * 'Hook' your environment to the env api by calling `hook_env` - Send it the environment ID, pointer to the istream array, and the number of istream elements.
+
+2. Create the main environment loop
+  * create the function `void *main_loop(void *state)` - state is used to transfer state information back and forth between the api and the env
+  * output from the backend is submitted to a queue, the environment runs in its own thread and should grab work from the queue whenever it's ready. 
+  * create pointer of type `struct job* work; `
