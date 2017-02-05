@@ -4,3 +4,8 @@ A nobjs neur can 'subscribe' to a particular input stream and will be feed that 
 input streams can either be granular (single stream to single neur on single object) or very broad (single stream to many neurs on many objs).  
 output streams are the same as input stream but reversed. A neur 'subscribes' to output stream, upon firing it will call a function pointer that interacts the env backend.  
 any other details should be abstracted   
+
+### Using the env api
+1. Create initializing function for the environment
+  * `void init_env_lr(struct env_control *ec, struct env_dat *dat, int env)`
+  * The environment should keep a point to the env_control and env_dat structs as they are used to pass control information and data between the environment and backend engine  
