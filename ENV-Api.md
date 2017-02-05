@@ -8,4 +8,5 @@ any other details should be abstracted
 ### Using the env api
 1. Create initializing function for the environment
   * `void init_env_lr(struct env_control *ec, struct env_dat *dat, int env)`
-  * The environment should keep a point to the env_control and env_dat structs as they are used to pass control information and data between the environment and backend engine  
+  * The environment should keep a pointer to the env_control and env_dat structs as they are used to pass control information and data between the environment and backend engine
+  * Create and array of doubles to hold values for istreams, the backend will grab these values. Note that depending on the rate of change of the values, the backend is not guaranteed to grab every value as it changes.   
