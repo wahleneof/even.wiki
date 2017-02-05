@@ -13,6 +13,9 @@ any other details should be abstracted
   * 'Hook' your environment to the env api by calling `hook_env` - Send it the environment ID, pointer to the istream array, and the number of istream elements.
 
 2. Create the main environment loop
-  * create the function `void *main_loop(void *state)` - state is used to transfer state information back and forth between the api and the env
+  * create the function `void *main_loop(void *state)` - state is used to transfer state information back and forth between the api and the env, state of 0 is means to continue
   * output from the backend is submitted to a queue, the environment runs in its own thread and should grab work from the queue whenever it's ready. 
   * create pointer of type `struct job* work; `
+  * Create the main while loop, make it continue when state == 0:   
+    `int *main_state = (int *)state;`  
+    `while((*maint_sate)==0) {`
